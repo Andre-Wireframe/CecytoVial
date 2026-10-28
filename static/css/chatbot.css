@@ -1,4 +1,4 @@
-@import url("/static/css/styles.css");
+@import url("/static/css/styles.css"); /* Importacion de la hoja de estilos base externa */
 
 /* Andre-wireframe */
 
@@ -7,7 +7,7 @@
     height: 100vh;
     display: flex;
     padding-top: 70px;
-}
+} /* Contenedor principal de la interfaz de chat con altura completa y espacio superior */
 
 .left-bar {
     flex: 1.4;
@@ -15,29 +15,29 @@
     width: 100%;
     padding: 30px 20px;
     text-align: center;
-}
+} /* Estilos de la barra lateral izquierda del panel de chat */
 
 .left-bar ul {
     list-style: none;
-}
+} /* Eliminacion de viñetas en las listas de la barra lateral */
 
 .left-bar li {
     font-size: 23px;
     line-height: 35px;
     margin-bottom: 30px;
-}
+} /* Tamano de fuente y espaciado para los elementos de lista en la barra lateral */
 
 .left-bar small {
     font-size: 15px;
     color: var(--elementos);
     margin: 0 20px;
-}
+} /* Estilos para texto pequeno de anotaciones o subtitulos en la barra lateral */
 
 .logo {
     width: 50%;
     border-radius: 100%;
     margin-top: 20px;
-}
+} /* Imagen de logotipo circular adaptada para la barra lateral */
 
 .chat {
     flex: 5;
@@ -48,7 +48,7 @@
     align-items: flex-start;
     flex-direction: column;
     border-left: 5px solid var(--elementos);
-}
+} /* Contenedor principal del area de conversacion con borde izquierdo divisor */
 
 .chat-button {
     font-size: 25px;
@@ -58,11 +58,11 @@
     border: 2px solid rgb(131, 99, 20);
     cursor: pointer;
     transition-duration: 0.3s;
-}
+} /* Boton circular de envio o interaccion para el chat */
 
 .chat-button:hover {
     background-color: rgb(173, 134, 34);
-}
+} /* Efecto de cambio de color al pasar el cursor sobre el boton de chat */
 
 input {
     font-size: 22px;
@@ -72,11 +72,11 @@ input {
     width: 60%;
     margin-right: 10px;
     transition-duration: 0.3s;
-}
+} /* Campo de texto redondeado para escribir mensajes en el chat */
 
 input:focus {
     border: 3px solid rgb(131, 99, 20);
-}
+} /* Cambio de color en el borde del campo de texto al seleccionarlo */
 
 .controls {
     padding: 30px;
@@ -85,7 +85,7 @@ input:focus {
     text-align: center;
     justify-content: center;
     border-top: 5px solid var(--elementos);
-}
+} /* Barra inferior de controles para la entrada de texto y botones del chat */
 
 .chat-container {
     background-color: rgb(252, 219, 137);
@@ -94,7 +94,7 @@ input:focus {
     padding: 30px;
     display: flex;
     flex-direction: column;
-}
+} /* Contenedor interno donde se despliegan los mensajes del chat */
 
 .burble {
     padding: 15px 15px;
@@ -102,7 +102,7 @@ input:focus {
     line-height: 30px;
     max-width: 60%;
     margin-bottom: 20px;
-}
+} /* Estilos generales base para los globos o burbujas de conversacion */
 
 .bot {
     align-self: flex-start;
@@ -111,7 +111,7 @@ input:focus {
     border-radius: 20px 20px 20px 0;
     color: white;
     font-weight: 600;
-}
+} /* Estilo y alineacion especifica para los mensajes enviados por el bot */
 
 .user {
     align-self: flex-end;
@@ -120,7 +120,7 @@ input:focus {
     color: rgb(131, 100, 21);
     font-weight: 600;
     border-radius: 20px 20px 0px 20px;
-}
+} /* Estilo y alineacion especifica para los mensajes enviados por el usuario */
 
 
 

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap'); /* Importacion de la fuente Google Sans desde Google Fonts */
 
 /* Andre-wireframe */
 
@@ -7,20 +7,20 @@
     margin: 0;
     box-sizing: border-box;
     font-family: "Google Sans", sans-serif;
-}
+} /* Reinicio basico de margenes y establecimiento de fuente general */
 
 :root {
     --fondo-1: white;
     --fondo-2: rgba(216, 33, 216, 0.118);
     --elementos: goldenrod;
     /*rgb(195, 103, 199)*/
-}
+} /* Definicion de variables globales de colores para el tema */
 
 html {
     scrollbar-width: auto;
     scroll-behavior: smooth;
     scrollbar-color: var(--elementos) var(--fondo-2);
-}
+} /* Configuracion del desplazamiento suave y estilo de la barra de navegacion del sitio */
 
 .button-underline {
     text-decoration: none;
@@ -30,11 +30,11 @@ html {
     font-weight: 600;
     color: rgb(158, 134, 0);
     transition-duration: 0.3s;
-}
+} /* Estilos base para botones con linea inferior */
 
 .button-underline:hover {
     background-color: rgb(233, 217, 127);
-}
+} /* Efecto al pasar el cursor sobre los botones con subrayado */
 
 .navbar {
     position: fixed;
@@ -47,25 +47,25 @@ html {
     z-index: 20;
     background-color: white;
     border-bottom: 2px solid var(--elementos);
-}
+} /* Estilos de la barra de navegacion fija en la parte superior */
 
 .logo-img {
     border-radius: 100%;
     margin: 0 10px;
-}
+} /* Estilos para redondear la imagen del logotipo */
 
 .nav-title {
     display: flex;
     justify-content: center;
     align-items: center;
-}
+} /* Alineacion del titulo junto al logotipo */
 
 .nav-title a {
     text-decoration: none;
     color: var(--elementos);
     font-size: 22px;
     font-weight: 600;
-}
+} /* Formato del texto del titulo en la barra superior */
 
 .nav-items {
     display: flex;
@@ -73,35 +73,35 @@ html {
     align-items: center;
     margin-right: 20px;
     list-style: none;
-}
+} /* Alineacion horizontal de la lista de elementos del menu */
 
 .nav-item a {
     color: var(--elementos);
     text-decoration: none;
     font-weight: 500;
-}
+} /* Estilo base para los enlaces del menu */
 
 .nav-item a {
     margin: 0 13px;
     font-size: 20px;
     padding: 9px;
     transition-duration: 0.3s;
-}
+} /* Espaciado y transicion para los enlaces del menu */
 
 .active a {
     border-bottom: 4px solid var(--elementos);
-}
+} /* Indicador visual para la pestaña activa en el menu */
 
 .nav-item a:hover {
     background-color: rgb(233, 217, 127);
     border-radius: 5px;
-}
+} /* Efecto al pasar el cursor sobre las opciones del menu */
 
 header {
     height: 100vh;
     width: 100%;
     overflow: hidden;
-}
+} /* Contenedor del encabezado a pantalla completa */
 
 .head-video {
     height: auto;
@@ -111,7 +111,7 @@ header {
     left: 0;
     border: none;
     aspect-ratio: 16 / 9;
-}
+} /* Dimensiones y proporcion del video de fondo */
 
 .hero {
     position: absolute;
@@ -124,7 +124,7 @@ header {
     justify-content: flex-start;
     align-items: center;
     z-index: 1;
-}
+} /* Capa superpuesta oscura sobre el video principal */
 
 .hero-text {
     background-color: white/*rgb(216, 201, 215)*/;
@@ -132,7 +132,7 @@ header {
     border-radius: 20px;
     border: 5px solid var(--elementos);
     margin-left: 50px;
-}
+} /* Cuadro de texto principal sobre la imagen o video de entrada */
 
 .hero-text h1 {
     font-size: 50px;
@@ -140,13 +140,13 @@ header {
     margin-bottom: 25px;
     color: rgb(187, 141, 24);
     /*rgb(161, 75, 164)*/
-}
+} /* Formato del titulo principal en la seccion hero */
 
 .hero-text h2 {
     color: var(--elementos);
     font-size: 25px;
     margin-bottom: 40px;
-}
+} /* Formato del subtitulo en la seccion hero */
 
 .about {
     height: 80vh;
@@ -156,25 +156,25 @@ header {
     align-items: center;
     flex-direction: column;
     width: 70%;
-}
+} /* Estilos de alineacion y tamano para la seccion acerca de */
 
 p {
     font-size: 23px;
     line-height: 35px;
     margin-bottom: 40px;
-}
+} /* Tamano de letra y espaciado de lineas para los parrafos */
 
 main {
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
-}
+} /* Estructura principal centrada verticalmente */
 
 h3 {
     font-size: 35px;
     margin-bottom: 40px;
     color: var(--elementos);
-}
+} /* Estilos generales para los titulos de nivel 3 */
 
-/* 01000001 01101110 01100100 01110010 01100101 00101101 01110111 01101001 01110010 01100101 01100110 01110010 01100001 01101101 01100101 */
+/* 01000001 01101110 01100100 01110010 01100101 00101101 01110111 01101001 01110010 01100101 01100101 01100110 01110010 01100001 01101101 01100101 */

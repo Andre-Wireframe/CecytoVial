@@ -1,20 +1,20 @@
-@import url("/static/css/styles.css");
+@import url("/static/css/styles.css"); /* Importacion de la hoja de estilos base externa */
 
 /* Andre-wireframe */
 
 .desarrolladores {
     width: 70%;
     margin: 150px 0;
-}
+} /* Contenedor principal para la seccion de desarrolladores con margenes y ancho definido */
 
 .desarrollador {
     width: 100%;
     border-bottom: 3px solid var(--elementos);
-}
+} /* Estilo individual para cada ficha o tarjeta de desarrollador con linea divisoria */
 
 img {
     border-radius: 20px;
     margin-bottom: 30px;
-}
+} /* Estilos generales para redondear esquinas y dar margen inferior a las imagenes */
 
 /* 01000001 01101110 01100100 01110010 01100101 00101101 01110111 01101001 01110010 01100101 01100110 01110010 01100001 01101101 01100101 */

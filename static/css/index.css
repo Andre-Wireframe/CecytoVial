@@ -1,4 +1,4 @@
-@import url("/static/css/styles.css");
+@import url("/static/css/styles.css"); /* Importacion de la hoja de estilos base externa */
 
 /* Andre-wireframe */
 
@@ -12,7 +12,7 @@
     padding: 10px 20px;
     background-color: white;
     z-index: 2;
-}
+} /* Estilos para el menu de navegacion secundario con posicion pegajosa */
 
 .text-generic {
     width: 70%;
@@ -23,19 +23,19 @@
     border-top: 5px solid var(--elementos);
     padding: 150px 0;
     text-align: justify;
-}
+} /* Contenedor para bloques de texto generico centrados con bordes superiores */
 
 .que-img {
     margin-bottom: 40px;
     border-radius: 20px;
-}
+} /* Bordes redondeados y separacion inferior para imagenes genericas */
 
 .text-generic .container {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-}
+} /* Contenedor interno flexible para alinear elementos verticalmente */
 
 .marques {
     width: 100%;
@@ -43,29 +43,29 @@
     border-bottom: 5px solid var(--elementos);
     padding: 20px 0;
     text-align: center;
-}
+} /* Estilos para franjas o marquesinas con bordes superior e inferior */
 
 .marques h3 {
     font-size: 40px;
     margin-bottom: 0;
-}
+} /* Tamano de fuente y eliminacion de margen para titulos dentro de marquesinas */
 
 .carrusel-img {
     height: 120px;
     border-radius: 50%;
     margin: 0 30px;
-}
+} /* Estilos circulares y espaciado para imagenes de carrusel */
 
 .apartados {
     width: 70%;
     padding: 70px 0;
-}
+} /* Contenedor principal para agrupar diferentes apartados tematicos */
 
 .apartado {
     margin-bottom: 100px;
     border-bottom: 5px solid var(--elementos);
     text-align: justify;
-}
+} /* Estilo individual para cada apartado con margen inferior y linea divisoria */
 
 .images {
     display: flex;
@@ -73,12 +73,12 @@
     align-items: center;
     margin-bottom: 20px;
     width: 100%;
-}
+} /* Contenedor flexible para alinear galerias de imagenes horizontalmente */
 
 .apartados h4 {
     color: var(--elementos);
     font-size: 35px;
     margin-bottom: 20px;
-}
+} /* Estilos de color y tamano para los subtitulos de cada apartado */
 
 /* 01000001 01101110 01100100 01110010 01100101 00101101 01110111 01101001 01110010 01100101 01100110 01110010 01100001 01101101 01100101 */
