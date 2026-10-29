@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/cuestionario.css">
+    <title>Cecyto Vial-Cuestionario</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-title">
+            <a href="/index.html"><img src="/static/img/logo.png" height="50" alt="Logo"class="logo-img"></a>
+            <a href="/index.html">Cecyto Vial-Educación Vial</a>
+        </div>
+
+        <ul class="nav-items">
+            <li class="nav-item">
+                <a class="nav-link" href="/index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/templates/chatbot.html">ChatBot</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/templates/blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/templates/desarrolladores.html">Desarrolladores</a>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="/templates/cuestionario.html">Cuestionario</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">Cerrar Sesión</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <form action="">
+            <div class="quest">
+                <h4>
+                    Según el Reglamento de Tránsito del Estado de México, 
+                    ¿quiénes están obligados a usar el cinturón de seguridad en un vehículo en movimiento?
+                </h4>
+                <label>a) Únicamente el conductor y el copiloto.</label><input value="1" name="1" type="radio"><br>
+                <label>b) Todos los ocupantes del vehículo.</label><input value="2" name="1" type="radio"><br>
+                <label>c) Solo las personas adultas que viajan en la parte delantera.</label><input value="3" name="1" type="radio">
+            </div>
+
+            <div class="quest">
+                <h4>
+                    ¿Cuál es el límite máximo de velocidad permitido al transitar por zonas escolares?
+                </h4>
+                <label>a) 40 km/h</label><input value="1" name="2" type="radio"><br>
+                <label>b) 30 km/h</label><input value="2" name="2" type="radio"><br>
+                <label>c) 20 km/h</label><input value="3" name="2" type="radio"><br>
+            </div>
+
+            <div class="quest">
+                <h4>
+                    ¿Está permitido utilizar el teléfono celular mientras se conduce un vehículo?
+                </h4>
+                <label>a) Sí, siempre y cuando sea para leer mensajes cortos.</label><input value="1" name="3" type="radio"><br>
+                <label>b) Sí, si el vehículo está detenido momentáneamente en un semáforo en rojo.</label><input value="2" name="3" type="radio"><br>
+                <label>c) No, está prohibido a menos que se utilice un dispositivo de manos libres.</label><input value="3" name="3" type="radio">
+            </div>
+
+            <div class="quest">
+                <h4>
+                    En una intersección o crucero donde no hay semáforos ni señalamientos, ¿qué vehículo tiene la prioridad de paso?
+                </h4>
+                <label>a) El vehículo que transite por la vía más amplia o recta.</label><input value="1" name="4" type="radio"><br>
+                <label>b) El vehículo que llegue primero al crucero sin importar el lado.</label><input value="2" name="4" type="radio"><br>
+                <label>c) El vehículo que se aproxime por el lado derecho.</label><input value="3" name="4" type="radio">
+            </div>
+
+            <div class="quest">
+                <h4>
+                     ¿Qué acción debes realizar obligatoriamente ante una señal gráfica de "ALTO"?
+                </h4>
+                <label>a) Disminuir la velocidad y pasar con precaución si no vienen autos.</label><input value="1" name="5" type="radio"><br>
+                <label>b) Detener completamente el vehículo antes de la línea de parada o cruce peatonal.</label><input value="2" name="5" type="radio"><br>
+                <label>c) Detenerse únicamente si hay peatones cruzando en ese momento.</label><input value="3" name="5" type="radio"><br>
+            </div>
+
+            <div class="quest">
+                <h4>
+                    ¿Cómo deben viajar los niños pequeños o de baja estatura en un automóvil particular?
+                </h4>
+                <label>a) En el asiento trasero utilizando un sistema de retención infantil (silla de seguridad) adecuado.</label><input value="1" name="6" type="radio"><br>
+                <label>b) En el asiento delantero siempre y cuando vayan abrazados por un adulto.</label><input value="2" name="2" type="radio"><br>
+                <label>c) De pie entre los asientos delanteros para que no se aburran.</label><input value="3" name="6" type="radio"><br>
+            </div>
+
+            <button type="submit" class="button-underline">Enviar</button>
+        </form>
+    </main>
+</body>
+</html>

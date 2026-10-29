@@ -26,10 +26,13 @@ html {
     text-decoration: none;
     font-size: 25px;
     padding: 15px 20px;
+    border: none;
     border-bottom: 5px solid var(--elementos);
     font-weight: 600;
     color: rgb(158, 134, 0);
     transition-duration: 0.3s;
+    background-color: transparent;
+    cursor: pointer;
 }
 
 .button-underline:hover {
