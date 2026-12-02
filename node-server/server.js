@@ -354,5 +354,24 @@ app.post("/eliminar", async(request, response) => {
     });
 });
 
+app.post("/cuest", (request, response) => {
+    const data = request.body;
+    const array = data.array;
+    console.log(array);
+    let points = 0;
+
+    if (array[0] === "1") { points += 1 };
+    if (array[1] === "3") { points += 1 };
+    if (array[2] === "3") { points += 1 };
+    if (array[3] === "3") { points += 1 };
+    if (array[4] === "2") { points += 1 };
+    if (array[5] === "1") { points += 1 };
+
+    response.status(201).json({
+        "status":1,
+        "points":points
+    });
+});
+
 const port = process.env.PORT;
 app.listen(port, () => console.log("Servidor listo en ", port));
