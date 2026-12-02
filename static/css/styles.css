@@ -89,6 +89,7 @@ html {
     font-size: 20px;
     padding: 9px;
     transition-duration: 0.3s;
+    cursor: pointer;
 }
 
 .active a {
