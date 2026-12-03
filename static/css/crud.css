@@ -1,0 +1,54 @@
+@import url("/static/css/styles.css");
+
+form {
+    margin: 50px 0;
+}
+
+.multas {
+    width: 70%;
+}
+
+.multas {
+    margin-bottom: 60px;
+    overflow-x: auto;
+}
+
+.multas table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.multas th,
+.multas td {
+    padding: 12px;
+    border: 2px solid var(--elementos);
+    text-align: left;
+}
+
+.multas th {
+    color: rgb(158, 134, 0);
+}
+
+@media (max-width: 900px) {
+    .multas {
+        width: 85%;
+    }
+
+    .fine-form {
+        padding-top: 130px;
+    }
+}
+
+@media (max-width: 600px) {
+    .multas {
+        width: 90%;
+    }
+
+    form {
+        margin: 50px 20px;
+    }
+
+    .multas table {
+        min-width: 550px;
+    }
+}

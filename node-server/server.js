@@ -357,7 +357,6 @@ app.post("/eliminar", async(request, response) => {
 app.post("/cuest", (request, response) => {
     const data = request.body;
     const array = data.array;
-    console.log(array);
     let points = 0;
 
     if (array[0] === "1") { points += 1 };
@@ -370,6 +369,100 @@ app.post("/cuest", (request, response) => {
     response.status(201).json({
         "status":1,
         "points":points
+    });
+});
+
+app.get("/multas", async (request, response) => {
+    const token = request.cookies.access_token;
+
+    if (!token) {
+        response.status(500).json({
+            "status":0
+        });
+        return;
+    }
+
+    jwt.verify(token, SECRET_KEY, async (error, decoded) => {
+        if (error) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        if (!decoded.type) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        const { data, error: error_db } = await supabase
+        .from("multas")
+        .select("*");
+
+        if (error_db) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        response.status(201).json({
+            "status":1,
+            "data":data
+        });
+    });
+});
+
+app.post("/post-multa", async (request, response) => {
+    const token = request.cookies.access_token;
+
+    if (!token) {
+        response.status(500).json({
+            "status":0
+        });
+        return;
+    }
+
+    jwt.verify(token, SECRET_KEY, async (error, decoded) => {
+        if (error) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        if (!decoded.type) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        const req = request.body;
+        const data = req.data;
+
+        const { error: error_db } = await supabase
+        .from("multas")
+        .insert([{
+            motivo: data.motivo,
+            precio: data.precio,
+            placa: data.placa,
+            fecha: data.fecha
+        }]);
+
+        if (error_db) {
+            console.log(error_db);
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        response.status(201).json({
+            "status":1,
+        });
     });
 });
 

@@ -40,7 +40,7 @@ async function login() {
         }
     });
 
-    const request = await fetch("/api/login", {
+    const request = await fetch("http://localhost:3001/login", {
         method:"post",
         headers:{"Content-Type":"application/json"},
         body: JSON.stringify({

@@ -3,9 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Administrador</title>
+    <link rel="stylesheet" href="/static/css/crud.css">
+    <link rel="stylesheet" href="/static/css/login.css">
+    <title>Cecyto Vial-Multas</title>
 </head>
 <body>
-    
+    <main>
+        <form>
+            <h3>Agregar multa</h3>
+
+            <label for="motivo">Motivo</label>
+            <textarea id="motivo" name="motivo" required></textarea>
+
+            <label for="precio">Precio</label>
+            <input id="precio" name="precio" type="number" required>
+
+            <label for="placa">Placa</label>
+            <input id="placa" name="placa" type="text" required>
+
+            <label for="fecha">Fecha</label>
+            <input id="fecha" name="fecha" type="date" required>
+
+            <button type="button" onclick="send()" class="button-underline">Agregar</button>
+        </form>
+
+        <!--
+        <a href="https://infracciones.ssedomex.gob.mx/" target="_blank" class="button-underline">Paga tu multa aqui</a>
+        -->
+
+        <section class="multas">
+            <h3>Multas registradas</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Motivo</th>
+                        <th>Precio</th>
+                        <th>Placa</th>
+                        <th>Fecha</th>
+                        <th>Estatus</th>
+                    </tr>
+                </thead>
+                <tbody id="table">
+
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="/static/js/multa.js"></script>
 </body>
 </html>
