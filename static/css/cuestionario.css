@@ -32,4 +32,78 @@ input[type="radio"] {
     border: 1px solid var(--elementos);
 }
 
+@media (max-width: 900px) {
+    form {
+        width: 85%;
+        padding: 130px 0 70px;
+    }
+
+    .quest {
+        padding: 24px 0;
+        margin-bottom: 38px;
+    }
+
+    h4 {
+        font-size: 30px;
+    }
+
+    label {
+        font-size: 21px;
+    }
+
+    input[type="radio"] {
+        transform: scale(1.7);
+    }
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 90%;
+        padding: 125px 0 50px;
+    }
+
+    .quest {
+        padding: 20px 0;
+        border-bottom-width: 3px;
+        margin-bottom: 28px;
+    }
+
+    h4 {
+        font-size: 22px;
+        line-height: 1.35;
+        margin-bottom: 16px;
+    }
+
+    .quest label {
+        display: block;
+        font-size: 17px;
+        line-height: 1.45;
+        margin: 14px 0 8px;
+    }
+
+    .quest br {
+        display: none;
+    }
+
+    input[type="radio"] {
+        display: block;
+        margin: 0 0 14px 12px;
+        transform: scale(1.35);
+    }
+}
+
+@media (max-width: 360px) {
+    form {
+        width: 94%;
+    }
+
+    h4 {
+        font-size: 20px;
+    }
+
+    .quest label {
+        font-size: 16px;
+    }
+}
+
 /* 01000001 01101110 01100100 01110010 01100101 00101101 01110111 01101001 01110010 01100101 01100110 01110010 01100001 01101101 01100101 */

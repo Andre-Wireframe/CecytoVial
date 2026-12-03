@@ -18,7 +18,17 @@ async function blog_post() {
     formData.append("content", content);
     formData.append("img", img.files[0]);
 
-    const request = await fetch("http://localhost:3001/add-blog", {
+    Swal.fire({
+        title: 'Cargando...',
+        text: 'Realizando petición',
+        allowOutsideClick: false,
+        allowEscapeKey: false,
+        didOpen: () => {
+            Swal.showLoading();
+        }
+    });
+    
+    const request = await fetch("/api/add-blog", {
         method: "post",
         credentials: "include",
         body: formData
