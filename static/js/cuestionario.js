@@ -17,7 +17,7 @@ async function send_quest() {
         return;
     }
 
-    const request = await fetch("http://localhost:3001/cuest", {
+    const request = await fetch("/api/cuest", {
         method: "post",
         headers: {"Content-Type":"application/json"},
         body: JSON.stringify({

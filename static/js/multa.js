@@ -93,7 +93,7 @@ async function send() {
         icon: "success"
     });
 
-    location.reload;
+    location.reload();
 }
 
 get();
