@@ -9,6 +9,7 @@ import cookieParser from "cookie-parser";
 import multer from "multer";
 import path from "path";
 import fs from "fs/promises";
+import { request } from "http";
 
 const SECRET_KEY=process.env.APP_SECRET_KEY;
 
@@ -462,6 +463,133 @@ app.post("/post-multa", async (request, response) => {
 
         response.status(201).json({
             "status":1,
+        });
+    });
+});
+
+app.post("/del-multa", async (request, response) => {
+    const token = request.cookies.access_token;
+
+    if (!token) {
+        response.status(500).json({
+            "status":0
+        });
+        return;
+    }
+
+    jwt.verify(token, SECRET_KEY, async (error, decoded) => {
+        if (error) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        if (!decoded.type) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        const req = request.body;
+        const id = req.id;
+
+        const { error: error_db } = await supabase
+        .from("multas")
+        .delete()
+        .eq("id", id);
+
+        if (error_db) {
+            console.log(error_db);
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        response.status(201).json({
+            "status":1,
+        });
+    });
+});
+
+app.post("/upd-multa", async (request, response) => {
+    const token = request.cookies.access_token;
+
+    if (!token) {
+        response.status(500).json({
+            "status":0
+        });
+        return;
+    }
+
+    jwt.verify(token, SECRET_KEY, async (error, decoded) => {
+        if (error) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        if (!decoded.type) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        const req = request.body;
+        const id = req.id;
+
+        const { error: error_db } = await supabase
+        .from("multas")
+        .update({
+            estatus: true
+        })
+        .eq("id", id);
+
+        if (error_db) {
+            console.log(error_db);
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        response.status(201).json({
+            "status":1,
+        });
+    });
+});
+
+app.get("/user-status", (request, response) => {
+    const token = request.cookies.access_token;
+
+    if (!token) {
+        response.status(500).json({
+            "status":0
+        });
+        return;
+    }
+
+    jwt.verify(token, SECRET_KEY, (error, decoded) => {
+        if (error) {
+            response.status(500).json({
+                "status":0
+            });
+            return;
+        }
+
+        if (!decoded.type) {
+            response.status(201).json({
+                "status":0
+            });
+            return;
+        }
+
+        response.status(201).json({
+            "status":"admin"
         });
     });
 });

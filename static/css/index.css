@@ -125,8 +125,13 @@
 }
 
 @media (max-width: 600px) {
+    .images {
+        display: flex;
+        flex-direction: column;
+    }
+
     .index-nav {
-        top: 130px;
+        top: 105px;
         width: calc(100% - 24px);
         max-width: none;
         margin: 14px 12px 0;

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/static/css/crud.css">
+    <link rel="stylesheet" href="/static/css/multa.css">
     <link rel="stylesheet" href="/static/css/login.css">
     <title>Cecyto Vial-Multas</title>
 </head>
@@ -25,6 +25,7 @@
             <input id="fecha" name="fecha" type="date" required>
 
             <button type="button" onclick="send()" class="button-underline">Agregar</button>
+            <a class="button-underline" href="/index.html">Cancelar</a>
         </form>
 
         <!--
@@ -41,10 +42,11 @@
                         <th>Placa</th>
                         <th>Fecha</th>
                         <th>Estatus</th>
+                        <th>Actions</th>
                     </tr>
                 </thead>
                 <tbody id="table">
-
+                    
                 </tbody>
             </table>
         </section>

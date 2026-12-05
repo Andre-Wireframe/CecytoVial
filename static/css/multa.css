@@ -18,8 +18,7 @@ form {
     border-collapse: collapse;
 }
 
-.multas th,
-.multas td {
+.multas th, .multas td {
     padding: 12px;
     border: 2px solid var(--elementos);
     text-align: left;
@@ -27,6 +26,15 @@ form {
 
 .multas th {
     color: rgb(158, 134, 0);
+}
+
+.mul-button {
+    background-color: transparent;
+    color: var(--elementos);
+    border: 1px solid var(--elementos);
+    border-radius: 5px;
+    margin: 5px 10px;
+    padding: 3px 5px;
 }
 
 @media (max-width: 900px) {
