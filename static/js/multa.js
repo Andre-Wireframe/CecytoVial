@@ -25,7 +25,7 @@ async function get() {
         fila.innerHTML = `
             <tr>
                 <td>${e.motivo}</td>
-                <td>${e.precio}</td>
+                <td>$${e.precio}</td>
                 <td>${e.placa}</td>
                 <td>${e.fecha}</td>
                 <td>${e.estatus ? "pagada" : "pendiente"}</td>
